@@ -49,4 +49,8 @@ The hardware is licensed under CC-BY-SA 4.0 and software under the zlib license 
 ![Picture](Pics/GuitarPicoPic.jpg)
 ![Picture](Pics/StompBox.jpg)
 ![Picture](GuitarPico/GuitarPico.png)
+<img width="566" height="309" alt="Resistor needed there" src="https://github.com/user-attachments/assets/663171b6-9aa8-41e4-a624-97eaa022a923" />
+
+
+
 
